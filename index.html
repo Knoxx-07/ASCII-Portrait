@@ -1,8 +1,6 @@
-
-<!-- saved from url=(0032)http://127.0.0.1:5500/index.html -->
-<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><title>Living Portrait For My Love</title>
+<title>Living Portrait For My Love</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<link rel="stylesheet" href="./index_files/css2">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Space+Grotesk:wght@500;700&display=swap">
 <style>
   /* Layout: a phosphor screen on top, then three quiet control groups (photos, style, music). Dark by choice. */
   :root {
@@ -75,14 +73,14 @@
   .txt:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 </style>
 
-<style lang="en" type="text/css" id="dark-mode-custom-style"></style><style lang="en" type="text/css" id="dark-mode-native-style"></style><style lang="en" type="text/css" id="dark-mode-native-sheet"></style></head><body><div class="wrap">
+<div class="wrap">
   <header>
     <h1>Living ASCII Portrait</h1>
     <span class="hint">tap or drag the face · swipe or arrow keys swap photos</span>
   </header>
 
   <div class="screen" id="screen">
-    <canvas id="c" role="img" aria-label="Animated ASCII rendering of the selected portrait" width="998" height="1247" style="filter: brightness(1.45) saturate(1.15) drop-shadow(rgba(255, 255, 255, 0.32) 0px 0px 5px); width: 798px; height: 997.5px; transform: scale(1);"></canvas>
+    <canvas id="c" role="img" aria-label="Animated ASCII rendering of the selected portrait"></canvas>
     <div class="crt" id="crtlayer"></div>
     <button class="fab" id="fab" type="button" aria-label="Play music">▶</button>
     <button class="nav prev" id="prev" aria-label="Previous photo">‹</button>
@@ -91,9 +89,9 @@
 
   <section class="group" aria-label="Photos">
     <h2>Photos</h2>
-    <div class="strip" id="strip"><button class="th" type="button" aria-label="Photo 1" aria-current="true"><img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4gHYSUNDX1BST0ZJTEUAAQEAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADb/2wBDAAoHBwgHBgoICAgLCgoLDhgQDg0NDh0VFhEYIx8lJCIfIiEmKzcvJik0KSEiMEExNDk7Pj4+JS5ESUM8SDc9Pjv/2wBDAQoLCw4NDhwQEBw7KCIoOzs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozv/wAARCACCAGgDASIAAhEBAxEB/8QAHAAAAQUBAQEAAAAAAAAAAAAABAADBQYHAgEI/8QANxAAAgEDAgQDBQcEAgMAAAAAAQIDAAQRBSEGEjFBEyJRMmFxcpEHFCMzUqGxQ2KBwRUkNNHh/8QAGQEAAwEBAQAAAAAAAAAAAAAAAQIDBAAF/8QAIBEAAgMAAwADAQEAAAAAAAAAAAECAxESITETFCJBBP/aAAwDAQACEQMRAD8Avin8JB/bQfhSXFxJyYIXA3NEc2I19yigIdVtbaSVWkUuX3AYZFRitZtg5JNxWsPFrcKuBuD1U10kjwDdWUDt1FNRanEY/F58JnGTT7X8LQl/FQgD1p5Vpk/sWdqcAu3nE8Qdehp2gtOmSaySVDkNnf8AzReaOE36dZpCuc16DXYA7zSzXBNeZo4cdb5pCvM17mgccyflP8ppV5J+U/ymlXHFY1rU/uNmqp+a4CqPfVA1XTIorkpEks0xGZnDZ8x3OKd4o1CVuIpYmZ2RAqoobGNqAS5Y55ufP92G/wBVSvEiVjbYovHt1/DvLqBR2ycUfa3+quVgjvxLnbDKDmhkuSxAZV+OCP8AdGWNzFBOsxCScpyV8TGf8kU+pgU5x8ZY7HizUNLR7HUbNJJ4xywrH5ckdQak14ykjH/b0qWPHtFX6fUCqWb9LriCO/bn5UDZTGTkmpPVL+K7vDNE11EpAH4iZzj12NRk0mMnJ9ss4430nCmbxoQxwGZMrn4jIoa848skBWyied84BfyKff61VXdXIzLGxznzAZ/k1E65qdtaxPaRQxvM+D4gY/h/sN6XkOtZfxx9YLbR+IrNdEeeGLflPxoST7TdPgYq9vLkDpt1rK7fUvBYoNgdietSun2Ut9MBDAzow8xI3oOWFVHTQuH+O7W6Mi3k5Us+UL9APTNXGC4juEDxOrKe4OawIwSaZeSo4ICn2T3FTejcVy6dIslvMQM+ZCcg0Ivo6S1mySk+E3ymlVYsuMUv7QyC2ycEMEbpSpflhuNlPrWtakRuqfZ1qOpahJqEF5bDxcFY35hy7eoBqHk+zviuOQlYraZfRJgP5ArRofHSNeW4JXAwD2ogTzg7SH61ysZF1mTz8H8TwddHlYj9DKw/Y0JLpWrJEy3Ok3MPvaFgPritnW7uR0kB+K06t/OOqof2pvlFdTMNtAklxLAp80aeYYxijImcqRHznHpuK2aS6inUrcWaSAjcMAwP1FAS6Tw9Pgy6NbrjusYX+MUrab0Ki0Y5dTyWds8viN5R0JqpSzvK7yMcsxJNal9qlpomm6DCLG3aKeaYADnYgKBk7E/Csv06OOa7UTcxjG5CjJNFeaNFfwsfCfDiXrrcXYwnVVPetQ062tLOMLCiqMdhVL0zXtIhCwOz27AYxKpUfWrVaXUM0WY5AR2INZ223rN0VFRxEbxPo1reRMybSEbHFZVcq9pcPE+QVOK1+9lgPtzKF6HLVm3F1pF4ouoHV+z8pz/mqwl3hK2PWo94a1uSyvwjORHJ5W/90qrkMhVgc9KVGVab0Fd7isPpWLPhpg7YFPLmuooJfCTy58o6V34Mg/pt9KnhPTkV1ikEb9LfSvce6uO08pEZrrtXLHlUk9q44xr7WtTW412GxQ7Wsfm+Zt/4xUHw9Y3D2b3luB4gJAJ7VH8TXjX/ABFfXLHPPO2D7s4FXDgN4xpYQ4OXOapP8wDV+rABrPUbucxtMksIQHMmM82OgHxqx8PWdx/xN1LIrIYdlUd6mrm0tre3aeOMFu2Kd08eHpkzEjMhG1QctNUYYZxexXCSvcvZeKVbzBmJ/YUNeMt5YTBrA28qrzDkG1aWukW+oMGJ5HXY9jTd1pVrbWktuFDcwOSe9PyxC8NbMRTrSp64geGeTMbKnOQpI670q1emDw+qYdok+UU6ppmH8pPlFPLUhh1a62PamubAyTgVDalxEbV2gsrSW9uB/TiGeX5j0FcdhPckZ6qPpUHxTdR2ejzlEHOUIHbrtULccU8S2sLyzaFEoG+PFyf2rPeLftE1TUo3s/uq2mfaxkmuw5LCj6iuJnzjPMQcVY+DrnktmQHdW6VVHDyt3JNH6PePpmoBZQQj7OPT30047HA1z4z00a41yA2EttLcCN2GxJqJsZ765XwY9RSKMHZncDP1pt7Jbocw5CTuGO9cHRLtVyYLdwe9ZkkegnpdPvtvaW8YSYSSBQHbOcn1ocXrXknhopZnOAB3qqR2f3eRFjBEjHGAxwTWiaDpUVjAJ2YSXDDc9l9wrs0G8UQfEHDMMfBF1FKFe5jQzByAMEb4FKveOddWztHt2GedTlfX3UqrBvOjLYot6zSYfyk+UU8KZh/JT5RQ+q3z2Fn4sUYkdmCqCcDfuaYguwuUeIpTJAPUim/DSCLkiUKBvgCgrLVhLhLiMRMejA5WpBjVI4/BJanjBLl0KhXjY59BmqPxFwemqXbzxwKg5cEsMb/Cr2SMEHtXDRISSRRaAnhltxwBFaW6yZyepAqlX1hFHqE3J7KuQP8AFfQNzbI0DBgCOU5rFtUs+WeQ43LE0ljxFqVyb0BgvZbeMIrZUdj2pm44jurcYXP1ptzyEqai7wF5KnGKb7NFknFdExo+qS32orJPJ5kIIHbFbNpVxHLbpygAMv718920zWs6yr2/etQ4O4gE6LEX3FdZHPBK58ljOftR0K5mjTVbdiyQjEsY7D9VKr5OI7m0dXUOrKQQRkEYpV0LMWAnXr0n4T+CnyioHWrzx75bZT5Yd2+Y1LyXC2tiZ3PlRM/tVVgLSytK/tO2TQsfWAqjr0ko8cmDRllfYYW8jdfYJ/igc8qVGXd0YzzA4IORQjLixpwUkWJrgeMyg9KLVhyjJyeuKrUF1405kZxzyt5Ywck/H0qetAqHlHmJ9pj3NajH4OXRIspmPXkP8Vl2r2Rc86jetTuRzwOn6lIqjXkB5iGGCOoNZ7fUaf8AP/SgXWnOzZC1A3StHK69xtWjXcSqh8u9UjWIxBdl2HtHOKEH2VsXRCcvkIPUGj9B1JtO1ONubCFsGgpZMysfWmCcHIrQ1qMifF6jfdL1Bbi0znOV/wBUqo/B2t+LZ+G7edRg0qyZnRs3VqNJ4gu/wLezU7sA7j3dqDthhQaBa5N7dtOejY5Qew7UarYFCT1hiuMcHZpCExURKPvFwkRYKHYDJ7UZczYU71HQ2o1K4MZcry75B700VrFk8RaNP0JLI+TByPaO5qYjhVB8Kj9JNxDbCG4fxCuwbuRUkGFazAzxwG2O4NAXmlQXm7jzfqGx/wDtSOQa4ag476FSa8Klf8JyHLRXA9yuP9isz4s0y5g1MROq+Vc+Vsitxn5gpx6VlvG0LSzrdYyd0NJ8aXaKqyUumZpcIVkwfSmjRl3Hidh6UxyZOKohGGaHfNZXo3wrbUqjzlGyOxpVOUNelIWNLDbbH8tfgKO7UqVZTYwG7Jx1rjRCfvjb0qVWr9IW+Fxg9kUUOlKlWoxHYr2lSrjhuX2TWfcZKBHNgDqKVKlY0fTLb/8A8p6E70qVch2NHqaVKlQAf//Z" alt=""></button></div>
+    <div class="strip" id="strip"></div>
     <div class="row">
-      <label class="file">Add photos<input id="files" type="file" accept="image/*" multiple=""></label>
+      <label class="file">Add photos<input id="files" type="file" accept="image/*" multiple></label>
       <button id="remove">Remove this one</button>
       <button id="slide" aria-pressed="false">Slideshow</button>
       <span class="spacer"></span>
@@ -148,11 +146,12 @@
     <div class="row">
       <button id="synth">Play built-in lo-fi</button>
       <label class="file">Load your song<input id="song" type="file" accept="audio/*"></label>
-      <button id="playpause" aria-pressed="false" disabled="">Pause</button>
+      <button id="playpause" aria-pressed="false" disabled>Pause</button>
       <label class="rng" style="flex-direction:row;align-items:center;gap:8px">Volume <input id="vol" type="range" min="0" max="1" step="0.05" value="0.7" style="width:110px"></label>
+      <audio id="defaultSong" src="Deewane%20-%20Navaan%20Sandhu%20(DJJOhAL.Com).mp3" preload="auto" loop></audio>
     </div>
     <div class="song" id="songname">No music playing. Pick a song from your device or start the built-in loop.</div>
-    <canvas id="eq" height="57" style="width:100%;height:46px" aria-hidden="true" width="993"></canvas>
+    <canvas id="eq" height="46" style="width:100%;height:46px" aria-hidden="true"></canvas>
   </section>
 </div>
 
@@ -356,6 +355,7 @@
 
   /* ---------- audio ---------- */
   var A = { ctx: null, master: null, an: null, data: null, src: null, timer: null, noise: null, step: 0, nextT: 0, bass: 0, mid: 0, prevBass: 0, ring: -1e9, lastBeat: 0 };
+  var defaultSong = document.getElementById("defaultSong");
   function ensureAudio() {
     if (A.ctx) { if (A.ctx.state === "suspended") A.ctx.resume(); return true; }
     var AC = window.AudioContext || window.webkitAudioContext; if (!AC) return false;
@@ -372,6 +372,7 @@
   function stopSources() {
     if (A.timer) { clearInterval(A.timer); A.timer = null; }
     if (A.src) { try { A.src.stop(); } catch (e) {} try { A.src.disconnect(); } catch (e) {} A.src = null; }
+    if (defaultSong && !defaultSong.paused) defaultSong.pause();
   }
   function setSongUI(text, playing) {
     $("songname").innerHTML = ""; var b = document.createElement("b"); b.textContent = text;
@@ -379,11 +380,33 @@
     $("playpause").disabled = false; $("playpause").setAttribute("aria-pressed", String(!playing));
     $("playpause").textContent = playing ? "Pause" : "Play";
   }
-  $("vol").oninput = function (e) { if (A.master) A.master.gain.value = +e.target.value; };
+  $("vol").oninput = function (e) {
+    if (A.master) A.master.gain.value = +e.target.value;
+    if (defaultSong) defaultSong.volume = +e.target.value;
+  };
   $("playpause").onclick = function () {
+    if (defaultSong && !A.ctx) {
+      if (defaultSong.paused) {
+        defaultSong.play();
+        setSongUI("Playing: Deewane - Navaan Sandhu", true);
+      } else {
+        defaultSong.pause();
+        setSongUI("Deewane - Navaan Sandhu", false);
+      }
+      syncFab();
+      return;
+    }
+    if (defaultSong && !defaultSong.paused) {
+      defaultSong.pause();
+      $("playpause").textContent = "Play";
+      $("playpause").setAttribute("aria-pressed", "true");
+      syncFab();
+      return;
+    }
     if (!A.ctx) return;
     if (A.ctx.state === "running") { A.ctx.suspend(); $("playpause").textContent = "Play"; $("playpause").setAttribute("aria-pressed", "true"); }
     else { A.ctx.resume(); $("playpause").textContent = "Pause"; $("playpause").setAttribute("aria-pressed", "false"); }
+    syncFab();
   };
   $("song").onchange = function (e) {
     var f = e.target.files && e.target.files[0]; e.target.value = ""; if (!f) return;
@@ -590,9 +613,22 @@
   if (document.fonts && document.fonts.load) {
     document.fonts.load("700 14px 'JetBrains Mono'").then(function () { S.fontReady = true; S.dirty = true; }, function () {});
   }
-  function musicState() { return A.ctx && (A.src || A.timer) ? (A.ctx.state === "running" ? "playing" : "paused") : "none"; }
+  function musicState() {
+    if (defaultSong && !defaultSong.paused) return "playing";
+    if (A.ctx && (A.src || A.timer)) return A.ctx.state === "running" ? "playing" : "paused";
+    return "none";
+  }
   $("fab").onclick = function () {
-    if (musicState() === "none") $("synth").click(); else $("playpause").click();
+    if (defaultSong && (!A.ctx || (!A.src && !A.timer))) {
+      if (defaultSong.paused) {
+        defaultSong.play();
+        setSongUI("Playing: Deewane - Navaan Sandhu", true);
+      } else {
+        defaultSong.pause();
+        setSongUI("Deewane - Navaan Sandhu", false);
+      }
+    } else if (musicState() === "none") $("synth").click();
+    else $("playpause").click();
     syncFab();
   };
   function syncFab() {
@@ -603,6 +639,22 @@
   setInterval(syncFab, 300);
   if (window.innerWidth < 520) { S.cols = 76; $("detail").value = 76; }
   addImage("portrait.jpeg", true);
+
+  defaultSong.volume = +$("vol").value;
+  defaultSong.addEventListener("play", function () { setSongUI("Playing: Deewane - Navaan Sandhu", true); syncFab(); });
+  defaultSong.addEventListener("pause", function () { setSongUI("Deewane - Navaan Sandhu", false); syncFab(); });
+  setSongUI("Playing: Deewane - Navaan Sandhu", true);
+  defaultSong.play().then(function () {
+    setSongUI("Playing: Deewane - Navaan Sandhu", true);
+  }).catch(function () {
+    setSongUI("Deewane - Navaan Sandhu (tap to play)", false);
+  });
+  function startDefaultSongOnce() {
+    if (defaultSong.paused && !A.ctx) {
+      defaultSong.play().then(function () { setSongUI("Playing: Deewane - Navaan Sandhu", true); }).catch(function () {});
+    }
+  }
+  document.addEventListener("pointerdown", startDefaultSongOnce, { once: true });
   requestAnimationFrame(frame);
 })();
-</script></body></html>
+</script>
